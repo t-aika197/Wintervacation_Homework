@@ -13,6 +13,7 @@ public class Hero {
 	}
 
 	public void showStatus() {
-		
+		/*・ start()：public、void。2 ⼈の Hero インスタンスを⽣成し、それぞれの showStatus()を呼び出す。どちらも最⼤ HP100、攻撃⼒ 20 とする。*/
+
 	}
 }
